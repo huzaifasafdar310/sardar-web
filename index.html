@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>@laladogar02 – Links</title>
+<meta name="claude:search" content="A dark link-in-bio page for the TikTok creator laladogar02. It has a profile picture, a Follow on TikTok button, links to YouTube, Instagram and a WhatsApp Channel, and four Urdu poetry quote cards that can be copied with one tap. Black, slate and gold theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap">
+<style>
+:root{--bg:#050506;--slate:#1b1f27;--slate2:#2a303c;--gold:#d6b46a;--white:#f4f2ec;--mute:#9a9fab;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{height:100%}
+body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% -10%,#1a1d25 0,var(--bg) 55%);color:var(--white);font:400 17px/1.5 "Cormorant Garamond",Georgia,serif;-webkit-font-smoothing:antialiased}
+main{max-width:520px;margin:0 auto;padding:44px 20px 60px;text-align:center}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.pfp{width:124px;height:124px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--slate2),var(--bg));border:1.5px solid var(--gold);box-shadow:0 0 28px rgba(214,180,106,.35),0 0 2px var(--gold);font:700 3.2rem "Cormorant Garamond",serif;color:var(--gold)}
+h1{margin:0;font:700 2rem/1.1 "Cormorant Garamond",serif;letter-spacing:.06em;color:var(--white)}
+.bio{margin:10px 0 26px;color:var(--gold);font-size:1.2rem;font-style:italic}
+.btn{display:block;width:100%;padding:15px 22px;border-radius:999px;text-decoration:none;color:var(--white);font:600 1.15rem "Cormorant Garamond",serif;letter-spacing:.04em;border:1px solid var(--slate2);background:linear-gradient(180deg,#14171d,#0b0c10);box-shadow:0 0 0 rgba(214,180,106,0);transition:box-shadow .3s,border-color .3s,transform .2s}
+.btn:hover,.btn:focus-visible{border-color:var(--gold);box-shadow:0 0 18px rgba(214,180,106,.3);transform:translateY(-2px)}
+.btn.main{background:var(--gold);color:#0b0b0d;border-color:var(--gold);font-weight:700;font-size:1.25rem;box-shadow:0 0 26px rgba(214,180,106,.35);margin-bottom:14px}
+.links{display:grid;gap:12px}
+h2{margin:44px 0 16px;font:600 1.3rem "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--gold)}
+.cards{display:grid;gap:14px}
+.card{background:linear-gradient(160deg,#12151b,#08090c);border:1px solid var(--slate2);border-radius:18px;padding:22px 18px 16px;box-shadow:0 0 22px rgba(214,180,106,.07),inset 0 0 0 1px rgba(255,255,255,.02)}
+.card p{margin:0 0 18px;direction:rtl;font:400 1.35rem/2.3 "Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;color:var(--white)}
+.copy{padding:8px 22px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 1rem "Cormorant Garamond",serif;cursor:pointer;transition:background .2s,color .2s}
+.copy:hover{background:var(--gold);color:#0b0b0d}
+.copy.done{background:var(--gold);color:#0b0b0d}
+footer{margin-top:44px;color:var(--mute);font-size:.95rem}
+.fade{opacity:0;animation:in .9s ease forwards;animation-delay:calc(var(--i,0)*.09s)}
+@keyframes in{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1}.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="pfp fade" style="--i:0" role="img" aria-label="Profile picture placeholder">L</div>
+  <h1 class="fade" style="--i:1">@laladogar02</h1>
+  <p class="bio fade" style="--i:2">Silence speaks louder than words</p>
+
+  <a class="btn main fade" style="--i:3" href="https://www.tiktok.com/@laladogar02" target="_blank" rel="noopener">Follow on TikTok</a>
+  <div class="links">
+    <a class="btn fade" style="--i:4" href="https://www.youtube.com/results?search_query=Sardar+Sab" target="_blank" rel="noopener">YouTube</a>
+    <a class="btn fade" style="--i:5" href="https://www.instagram.com/abdul140591" target="_blank" rel="noopener">Instagram</a>
+    <a class="btn fade" style="--i:6" href="https://wa.me/923009332970" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn fade" style="--i:7" href="https://claude.ai/artifact/J7AwK867fmHc8FNLVWGp3J" target="_blank" rel="noopener">My Portfolio</a>
+    <a class="btn fade" style="--i:8" href="https://claude.ai/artifact/2MjwyoQkMLLNAhUnvYEEF8" target="_blank" rel="noopener">Student Portal</a>
+  </div>
+
+  <h2 class="fade" style="--i:7">Featured words</h2>
+  <div class="cards" id="cards"></div>
+  <footer class="fade" style="--i:12">© 2026 laladogar02</footer>
+</main>
+
+<script>
+const quotes=[
+"خاموشی میں وہ شور ہے جو لفظوں میں نہیں ملتا",
+"جو دل میں رہ گیا، وہی سب سے گہرا لفظ تھا",
+"رات بہت لمبی تھی، مگر یادیں اس سے بھی لمبی نکلیں",
+"ہر مسکراہٹ کے پیچھے ایک کہانی چپ بیٹھی ہوتی ہے"
+];
+const box=document.getElementById("cards");
+quotes.forEach((q,i)=>{
+  const c=document.createElement("div");c.className="card fade";c.style.setProperty("--i",8+i);
+  const p=document.createElement("p");p.textContent=q;p.lang="ur";
+  const b=document.createElement("button");b.className="copy";b.type="button";b.textContent="Copy";
+  b.onclick=async()=>{
+    let ok=false;
+    try{await navigator.clipboard.writeText(q);ok=true}catch(e){
+      try{const t=document.createElement("textarea");t.value=q;t.style.cssText="position:fixed;opacity:0";document.body.appendChild(t);t.select();ok=document.execCommand("copy");t.remove()}catch(e2){}
+    }
+    b.textContent=ok?"Copied":"Press and hold to copy";b.classList.toggle("done",ok);
+    setTimeout(()=>{b.textContent="Copy";b.classList.remove("done")},1800);
+  };
+  c.append(p,b);box.append(c);
+});
+</script>
+</body>
+</html>
